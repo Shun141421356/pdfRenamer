@@ -1,0 +1,18 @@
+{
+  // キーワードの直後（または近傍）に種別名・案件名が記載されている前提
+  "TypeKeyword": "図面種別",
+  "NameKeyword": "案件名",
+
+  // キーワードから何文字以内を「近傍」とみなすか
+  "SearchRangeChars": 50,
+
+  // リネーム後のフォーマット: {type} と {name} が置換される
+  // 例: "調査図面_〇〇工事" → "{type}_{name}"
+  "FileNameFormat": "{type}_{name}",
+
+  // ログファイル名（EXEと同フォルダに生成）
+  "LogFileName": "rename_log.txt",
+
+  // true にすると実際にはリネームせず確認のみ（ドライラン）
+  "DryRun": true
+}
